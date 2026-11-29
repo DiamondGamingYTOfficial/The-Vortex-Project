@@ -1,1 +1,108 @@
 
+/* VORTEX PROJECT - MAIN STYLES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #08090d;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #252630;
+}
+
+nav h2 {
+    letter-spacing: 4px;
+    color: #a78bfa;
+}
+
+nav a {
+    color: #b8b8c5;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+/* HOMEPAGE */
+
+main {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.eyebrow {
+    color: #a78bfa;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+main h1 {
+    font-size: clamp(48px, 9vw, 100px);
+    line-height: 1;
+    letter-spacing: -3px;
+    margin-bottom: 25px;
+}
+
+main p {
+    color: #aaaabb;
+    margin-bottom: 30px;
+}
+
+/* BUTTON */
+
+.button {
+    background: #8b5cf6;
+    color: white;
+    padding: 15px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #a78bfa;
+    transform: translateY(-3px);
+}
+
+/* CONTENT SECTIONS */
+
+section {
+    padding: 100px 10%;
+    border-top: 1px solid #252630;
+}
+
+section h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+section p {
+    color: #aaaabb;
+}
